@@ -4,6 +4,11 @@
 This project is an Excel-based dashboard created to analyze electric vehicle population data.
 It provides key insights using KPIs, charts, and slicers for interactive analysis.
 
+## 📂 Dataset
+- Source: Electric Vehicle Population Dataset (public dataset)
+- The raw dataset is not included in this repository.
+- The dataset was cleaned and analyzed using Microsoft Excel.
+
 ## 📊 Key KPIs
 - Total EVs  
 - Average Electric Range (Miles)  
