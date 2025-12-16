@@ -5,30 +5,33 @@ This project is an Excel-based dashboard created to analyze electric vehicle pop
 It provides key insights using KPIs, charts, and slicers for interactive analysis.
 
 ## 📊 Key KPIs
-- Total EVs
-- Average Electric Range (Miles)
-- CAFV Eligibility Percentage
+- Total EVs  
+- Average Electric Range (Miles)  
+- CAFV Eligibility Percentage  
 
 ## 📈 Visualizations
-- EV Count by State
-- Top 10 EV Brands
-- CAFV Eligibility Status (Pie Chart)
+- EV Count by State  
+- Top 10 EV Brands  
+- CAFV Eligibility Status (Pie Chart)  
 
 ## 🎛 Interactive Filters
-- Model Year
-- Make
-- Electric Vehicle Type
+- Model Year  
+- Make  
+- Electric Vehicle Type  
 
 ## 🛠 Tools Used
-- Microsoft Excel 2016
-- Pivot Tables
-- Pivot Charts
-- Slicers
-- Excel Shapes & Formatting
+- Microsoft Excel 2016  
+- Pivot Tables  
+- Pivot Charts  
+- Slicers  
+- Excel Shapes & Formatting  
 
 ## 📁 Files Included
-- EV_Dashboard.xlsx
-- dashboard_preview.png
+- EV_Dashboard.xlsx  
+- dashboard_preview.png  
+
+## 📷 Dashboard Preview
+![Dashboard Preview](dashboard_preview.png)
 
 ## 👩‍💻 Created By
 Rose Mariya Martin
